@@ -3,7 +3,5 @@ export interface Users{
     email: string;
     company: {
         name: string;
-        catchPhrase: string;
-        bs: string;
     };
 }
